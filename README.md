@@ -1,73 +1,127 @@
-# Cyberion ThreatShield
+# Cyberion ThreatShield - Detection Engineering & Threat Hunting Platform
 
-Detection Engineering & Threat Hunting Platform
+## Overview
 
-## Dataset
+Cyberion ThreatShield is a Detection Engineering and Threat Hunting project focused on improving Security Operations Center (SOC) visibility through Windows Security Event Log analysis, Sigma rule development, MITRE ATT&CK mapping, incident investigation, and response planning.
 
-Primary source:
+The project utilizes Windows Security telemetry generated during the Nexora Active Directory Red Team Simulation to identify, investigate, and document potential security incidents.
 
-- nexora_attack_logs.evtx
-
-The dataset was generated during a controlled Active Directory Red Team Simulation and contains Windows Security Event Logs used for detection engineering and threat hunting analysis.
-
-## Investigated Events
-
-- Event ID 4769 (Kerberos Service Ticket Requests)
-- Event ID 4724 (Password Reset Attempts)
-- Event ID 4662 (Directory Service Access)
-- Event ID 5140 (SMB Share Access)
+---
 
 ## Objectives
 
-- Detection Engineering
-- Sigma Rule Development
-- Threat Hunting
-- MITRE ATT&CK Mapping
-- Incident Response Playbooks
+- Analyze Windows Security Event Logs
+- Develop Sigma Detection Rules
+- Perform Threat Hunting Investigations
+- Map Findings to MITRE ATT&CK
+- Create Incident Response Playbooks
+- Assess Detection Coverage
+
+---
+
+## Dataset
+
+Primary Dataset: nexora_attack_logs.evtx
+
+## Source:
+
+- Nexora Systems Active Directory Red Team Simulation
+
+### Observed Event IDs:
+
+- 4769 – Kerberos Service Ticket Request
+- 4724 – Password Reset Attempt
+- 4662 – Directory Service Access
+
+---
+
+## Project Structure
+
+```text
+Cyberion-ThreatShield-Detection-Engineering
+│
+├── case_reports
+├── datasets
+├── IOC_notes
+├── MITRE
+├── playbooks
+├── report
+├── screenshots
+├── sigma_rules
+├── threat_hunts
+└── README.md
+```
+# Deliverables
+
+## Detection Engineering
+- 16 Sigma Detection Rules
 - Detection Coverage Assessment
 
-## Project Progress
+## Threat Hunting
+- Kerberos Activity Investigation
+- Password Reset Investigation
+- Directory Service Access Investigation
 
-### Completed
-- Windows Event Log Analysis
-- Event ID 4769 Investigation
-- Event ID 4724 Investigation
-- Event ID 4662 Investigation
-- Sigma Detection Rule Development
-- Threat Hunting Documentation
-
-### In Progress
-- MITRE ATT&CK Mapping
-- Incident Response Playbooks
-- Detection Coverage Matrix
-- Final Report
-
-## Project Deliverables
-
-### Detection Engineering
-
-- 16 Sigma Rules
-- MITRE ATT&CK Mapping
-- Detection Coverage Assessment
-
-### Threat Hunting
-
-- Hunt 01: Kerberos Activity
-- Hunt 02: Password Reset Activity
-- Hunt 03: Directory Service Access
-
-### Incident Investigation
-
-- Case Report 01: Kerberoast Investigation
-- Case Report 02: DCSync Investigation
-
-### Response
-
+## Incident Response
 - Kerberoast Playbook
 - Password Reset Playbook
 - DCSync Playbook
 
-### Evidence
+## MITRE ATT&CK Mapping
 
-- Windows Security Event Logs (.evtx)
-- Event Analysis Screenshots
+Mapped Techniques Include:
+
+- T1087.002 Domain Account Discovery
+- T1552.001 Unsecured Credentials
+- T1558.003 Kerberoasting
+- T1003.006 DCSync
+- T1098 Account Manipulation
+
+# Key Findings
+
+- Kerberos Service Ticket Activity (Event ID 4769)
+- Password Reset Activity (Event ID 4724)
+- Directory Service Access Activity (Event ID 4662)
+
+Additional Sigma rules were developed to improve future detection coverage across Active Directory and Windows security monitoring use cases.
+
+# Skills Demonstrated
+
+- Detection Engineering
+- Threat Hunting
+- Windows Event Log Analysis
+- Active Directory Security Monitoring
+- Sigma Rule Development
+- MITRE ATT&CK Mapping
+- Incident Investigation
+- Incident Response Planning
+
+# Related Project
+
+This project is the defensive blue-team continuation of the Nexora Systems Active Directory Red Team Simulation. Attack activity generated during the Red Team assessment was used as the basis for log analysis, Sigma rule development, threat hunting investigations, MITRE ATT&CK mapping, and incident response planning.
+
+# Project Statistics
+
+- Dataset Analyzed: 1 EVTX Dataset
+- Security Events Investigated: 3
+- Sigma Detection Rules Developed: 16
+- Threat Hunt Reports: 3
+- Incident Case Reports: 2
+- Incident Response Playbooks: 3
+- MITRE ATT&CK Techniques Mapped: 5
+
+# Project Deliverables
+
+- Cyberion_ThreatShield_Detection_Engineering_Report.pdf
+- Cyberion_ThreatShield_Presentation.pptx
+- Sigma Detection Rule Library
+- Threat Hunt Reports
+- Incident Case Reports
+- Incident Response Playbooks
+- Detection Coverage Assessment
+
+# Author
+
+Mugundhan
+
+Cybersecurity Internship Project 
