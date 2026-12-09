@@ -1,0 +1,21 @@
+title: Kerberos TGT Request
+id: cyberion-014
+
+status: experimental
+
+description: Detects Kerberos TGT requests.
+
+logsource:
+  product: windows
+  service: security
+
+detection:
+  selection:
+    EventID: 4768
+
+  condition: selection
+
+level: medium
+
+tags:
+  - attack.credential_access

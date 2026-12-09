@@ -1,0 +1,21 @@
+title: Successful Logon
+id: cyberion-006
+
+status: experimental
+
+description: Detects successful logons.
+
+logsource:
+  product: windows
+  service: security
+
+detection:
+  selection:
+    EventID: 4624
+
+  condition: selection
+
+level: low
+
+tags:
+  - attack.initial_access

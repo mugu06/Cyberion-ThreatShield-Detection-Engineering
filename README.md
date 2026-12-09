@@ -25,3 +25,19 @@ The dataset was generated during a controlled Active Directory Red Team Simulati
 - MITRE ATT&CK Mapping
 - Incident Response Playbooks
 - Detection Coverage Assessment
+
+## Project Progress
+
+### Completed
+- Windows Event Log Analysis
+- Event ID 4769 Investigation
+- Event ID 4724 Investigation
+- Event ID 4662 Investigation
+- Sigma Detection Rule Development
+- Threat Hunting Documentation
+
+### In Progress
+- MITRE ATT&CK Mapping
+- Incident Response Playbooks
+- Detection Coverage Matrix
+- Final Report

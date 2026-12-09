@@ -1,0 +1,18 @@
+title: SMB Share Access
+id: cyberion-013
+
+status: experimental
+
+description: Detects SMB share access activity.
+
+logsource:
+  product: windows
+  service: security
+
+detection:
+  selection:
+    EventID: 5140
+
+  condition: selection
+
+level: medium

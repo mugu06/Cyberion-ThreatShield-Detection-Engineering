@@ -1,0 +1,17 @@
+title: PowerShell Execution
+id: cyberion-012
+
+status: experimental
+
+description: Detects PowerShell execution activity.
+
+logsource:
+  product: windows
+
+detection:
+  keyword:
+    - powershell.exe
+
+  condition: keyword
+
+level: medium

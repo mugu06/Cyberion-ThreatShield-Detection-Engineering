@@ -1,0 +1,18 @@
+title: Service Installation Detection
+id: cyberion-011
+
+status: experimental
+
+description: Detects service installation activity.
+
+logsource:
+  product: windows
+  service: system
+
+detection:
+  selection:
+    EventID: 7045
+
+  condition: selection
+
+level: high

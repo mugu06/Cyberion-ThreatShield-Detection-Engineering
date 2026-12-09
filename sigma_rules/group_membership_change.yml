@@ -1,0 +1,21 @@
+title: Security Group Membership Change
+id: cyberion-010
+
+status: experimental
+
+description: Detects modifications to group memberships.
+
+logsource:
+  product: windows
+  service: security
+
+detection:
+  selection:
+    EventID:
+      - 4728
+      - 4732
+      - 4756
+
+  condition: selection
+
+level: high

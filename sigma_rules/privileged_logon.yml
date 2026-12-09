@@ -1,0 +1,21 @@
+title: Privileged Logon Detection
+id: cyberion-007
+
+status: experimental
+
+description: Detects privileged logon activity.
+
+logsource:
+  product: windows
+  service: security
+
+detection:
+  selection:
+    EventID: 4672
+
+  condition: selection
+
+level: high
+
+tags:
+  - attack.privilege_escalation
