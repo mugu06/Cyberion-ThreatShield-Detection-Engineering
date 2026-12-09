@@ -1,0 +1,27 @@
+title: Directory Service Object Access
+id: cyberion-003
+
+status: experimental
+
+description: Detects Active Directory object access events which may be associated with DCSync activity.
+
+logsource:
+  product: windows
+  service: security
+
+detection:
+  selection:
+    EventID: 4662
+
+  condition: selection
+
+fields:
+  - SubjectUserName
+  - ObjectType
+  - AccessMask
+
+level: critical
+
+tags:
+  - attack.credential_access
+  - attack.t1003.006
