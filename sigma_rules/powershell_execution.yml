@@ -15,3 +15,7 @@ detection:
   condition: keyword
 
 level: medium
+
+falsepositives:
+  - Administrative PowerShell scripts
+  - IT automation tasks

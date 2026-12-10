@@ -25,3 +25,7 @@ level: medium
 tags:
   - attack.credential_access
   - attack.t1558.003
+  
+falsepositives:
+  - Legitimate service account activity
+  - Scheduled application authentication

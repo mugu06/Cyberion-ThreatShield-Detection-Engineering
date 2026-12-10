@@ -16,3 +16,6 @@ detection:
   condition: selection
 
 level: high
+
+falsepositives:
+  - Approved user offboarding process

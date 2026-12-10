@@ -19,3 +19,6 @@ level: medium
 
 tags:
   - attack.credential_access
+
+falsepositives:
+  - Normal Kerberos authentication activity

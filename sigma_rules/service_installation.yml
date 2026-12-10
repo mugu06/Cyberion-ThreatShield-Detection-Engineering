@@ -16,3 +16,7 @@ detection:
   condition: selection
 
 level: high
+
+falsepositives:
+  - Software installation
+  - Windows updates

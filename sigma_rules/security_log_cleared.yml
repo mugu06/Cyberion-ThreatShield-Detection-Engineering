@@ -16,3 +16,6 @@ detection:
   condition: selection
 
 level: critical
+
+falsepositives:
+  - Approved maintenance procedures

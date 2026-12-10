@@ -19,3 +19,7 @@ detection:
   condition: selection
 
 level: high
+
+falsepositives:
+  - Legitimate privilege assignment requests
+

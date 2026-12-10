@@ -19,3 +19,7 @@ level: medium
 
 tags:
   - attack.credential_access
+
+falsepositives:
+  - User entering incorrect password
+  - Expired account credentials

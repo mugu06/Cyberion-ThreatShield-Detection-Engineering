@@ -19,3 +19,6 @@ level: low
 
 tags:
   - attack.initial_access
+
+falsepositives:
+  - Normal user authentication

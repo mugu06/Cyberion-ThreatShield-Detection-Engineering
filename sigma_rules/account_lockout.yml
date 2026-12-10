@@ -19,3 +19,6 @@ level: medium
 
 tags:
   - attack.credential_access
+
+falsepositives:
+  - Multiple incorrect password attempts by the user

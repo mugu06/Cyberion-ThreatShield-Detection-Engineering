@@ -16,3 +16,6 @@ detection:
   condition: selection
 
 level: medium
+
+falsepositives:
+  - Approved employee onboarding

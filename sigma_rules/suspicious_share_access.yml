@@ -16,3 +16,7 @@ detection:
   condition: selection
 
 level: medium
+
+falsepositives:
+  - Legitimate file share access
+  - Backup operations

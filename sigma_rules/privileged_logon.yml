@@ -19,3 +19,6 @@ level: high
 
 tags:
   - attack.privilege_escalation
+
+falsepositives:
+  - Authorized administrator logons
